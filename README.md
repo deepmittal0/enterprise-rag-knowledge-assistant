@@ -1,5 +1,7 @@
 # Enterprise RAG Knowledge Assistant
 
+![Did retrieval find the right document? Compare the first retrieved document with the reference answer for each question. question: Q1   ·   expected doc: Policy   ·   first doc: Policy   ·   hit at one: 1](assets/project-illustration.jpg)
+
 **Portfolio project #39**  
 **Target roles:** AI  
 **Suggested stack:** Python, embeddings, vector search
