@@ -1,13 +1,24 @@
-# Enterprise RAG Knowledge Assistant
+# Enterprise Knowledge Retrieval Assistant
 
-![Did retrieval find the right document? Compare the first retrieved document with the reference answer for each question. question: Q1   ·   expected doc: Policy   ·   first doc: Policy   ·   hit at one: 1](assets/project-illustration.jpg)
+![Project illustration](assets/project-illustration.jpg)
 
-**Portfolio project #39**  
-**Target roles:** AI  
-**Suggested stack:** Python, embeddings, vector search
+## Problem and solution
+Retrieves relevant passages from synthetic policies using token-vector cosine similarity and returns an extractive answer with a source citation. Unmatched queries are routed for review.
 
-## Status
-Starter scaffold. Define requirements, implement the core workflow, add tests, document setup and limitations, and include only results you have actually measured.
+```mermaid
+flowchart LR
+ A[Input] --> B[Validation]
+ B --> C[Decision logic]
+ C --> D[Result]
+```
 
-## Data and security
-Use synthetic or authorized data only. Keep API keys in environment variables and do not commit credentials or personal/confidential data.
+## Quick start
+Python 3.11+; no third-party dependencies.
+
+```bash
+python knowledge_retrieval.py "How do I reset my password?"
+python -m unittest discover -s tests
+```
+
+## Limitations and next steps
+This is a retrieval baseline, not a production RAG system. Neural embeddings, LLM generation, vector database and benchmark evaluation remain future additions.
